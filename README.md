@@ -62,9 +62,9 @@ Designing atomic local storage engines with **SQLite (WAL + BLOB)**, deploying b
 
 Feel free to reach out for collaboration, code discussions, or project inquiries: 
 
-* 📢 **Telegram Dev Channel:** [@ASCTeam_Dev](/url?sa=i&source=web&rct=j&url=https://t.me/ASCTeam_Dev&ved=2ahUKEwjVuJiHvLWYAxWKQvEDHWq7An0Qy_kOegcIAggTEJYB&opi=89978449&cd&psig=AOvVaw2nyw6bNWtp_37yVcfIWA6y&ust=1796326563943000)
-* 💬 **Direct Message on Telegram:** [@ASCroot](/url?sa=i&source=web&rct=j&url=https://t.me/ASCroot&ved=2ahUKEwjVuJiHvLWYAxWKQvEDHWq7An0Qy_kOegcIAggTEJoB&opi=89978449&cd&psig=AOvVaw2nyw6bNWtp_37yVcfIWA6y&ust=1796326563943000)
-* 🎵 **TikTok (Dev & Automotive):** [@ascroot](/url?sa=i&source=web&rct=j&url=https://www.tiktok.com/@ascroot&ved=2ahUKEwjVuJiHvLWYAxWKQvEDHWq7An0Qy_kOegcIAggTEJ4B&opi=89978449&cd&psig=AOvVaw2nyw6bNWtp_37yVcfIWA6y&ust=1796326563943000)
+* 📢 **Telegram Dev Channel:** [@ASCTeam_Dev](https://t.me/ASCTeam_Dev)
+* 💬 **Direct Message on Telegram:** [@ASCroot](https://t.me/ASCroot)
+* 🎵 **TikTok (Dev & Automotive):** [@ascroot](https://www.tiktok.com/@ascroot?_r=1&_t=ZS-9Btp9jxwr0p)
 * 📧 **Email:** artstudiocode@gmail.com
 
 
@@ -133,7 +133,7 @@ Feel free to reach out for collaboration, code discussions, or project inquiries
 
 Если у вас есть идеи для совместных проектов, вопросы по коду или предложения по сотрудничеству — пишите напрямую: 
 
-* 📢 **Telegram-канал с разработками:** [@ASCTeam_Dev](/url?sa=i&source=web&rct=j&url=https://t.me/ASCTeam_Dev&ved=2ahUKEwip_f36u7WYAxXlAtsEHfv6OScQy_kOegcIAggUEJYB&opi=89978449&cd&psig=AOvVaw11bjyW6DLF0RAzI-FiNJzv&ust=1796326538374000)
-* 💬 **Личные сообщения в Telegram:** [@ASCroot](/url?sa=i&source=web&rct=j&url=https://t.me/ASCroot&ved=2ahUKEwip_f36u7WYAxXlAtsEHfv6OScQy_kOegcIAggUEJoB&opi=89978449&cd&psig=AOvVaw11bjyW6DLF0RAzI-FiNJzv&ust=1796326538374000)
-* 🎵 **TikTok (проекты и автотематика):** [@ascroot](/url?sa=i&source=web&rct=j&url=https://www.tiktok.com/@ascroot&ved=2ahUKEwip_f36u7WYAxXlAtsEHfv6OScQy_kOegcIAggUEJ4B&opi=89978449&cd&psig=AOvVaw11bjyW6DLF0RAzI-FiNJzv&ust=1796326538374000)
+* 📢 **Telegram-канал с разработками:** [@ASCTeam_Dev](https://t.me/ASCTeam_Dev)
+* 💬 **Личные сообщения в Telegram:** [@ASCroot](https://t.me/ASCroot)
+* 🎵 **TikTok (проекты и автотематика):** [@ascroot](https://www.tiktok.com/@ascroot?_r=1&_t=ZS-9Btp9jxwr0p)
 * 📧 **Электронная почта:** artstudiocode@gmail.com
