@@ -36,7 +36,7 @@ Designing atomic local storage engines with **SQLite (WAL + BLOB)**, deploying b
 
 #### 🚀 Featured Projects
 
-#### ⚡ [SmartTalentBSPC](/url?sa=i&source=web&rct=j&url=https://github.com/ASCTeam-prog/Grade_tracker0713-smart-talent-)
+#### ⚡ [SmartTalentBSPC]([/url?sa=i&source=web&rct=j&url=https://github.com/ASCTeam-prog/Grade_tracker0713-smart-talent-](https://github.com/ASCTeam-prog/Grade_tracker0713-smart-talent-))
 
 **Cross-Platform Gamified Educational Ecosystem for BSPC Students & Curators** 
 
