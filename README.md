@@ -107,7 +107,7 @@ Feel free to reach out for collaboration, code discussions, or project inquiries
 
 #### 🚀 Актуальные проекты
 
-#### ⚡ [SmartTalentBSPC](/url?sa=i&source=web&rct=j&url=https://github.com/ASCTeam-prog/Grade_tracker0713-smart-talent-)
+#### ⚡ [SmartTalentBSPC](https://github.com/ASCTeam-prog/Grade_tracker0713-smart-talent-)
 
 **Кроссплатформенная геймифицированная экосистема для студентов и кураторов БГПК** 
 
